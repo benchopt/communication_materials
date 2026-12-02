@@ -1,3 +1,4 @@
+import base64
 import re
 import numpy as np
 
@@ -115,8 +116,8 @@ else:
 if V:
     add('<g transform="translate(-335,160)">')
 box(MX, MY, MW, MH, INK, "#fafaf8", sw=3, r=22)
-for cls, f in [("logo", "logo_svg_b64.txt"), ("logo-dark", "logo_dark_svg_b64.txt")]:
-    b64 = open(f"data/{f}").read()
+for cls, f in [("logo", "black"), ("logo-dark", "white")]:
+    b64 = base64.b64encode(open(f"../sharedimages/svg/benchopt_logo_{f}_path.svg", "rb").read()).decode()
     add(f'<image class="{cls}" x="519" y="{MY + 14}" width="90" height="55" href="data:image/svg+xml;base64,{b64}"/>')
 text(617, MY + 50, "benchmark", "mt")
 WB = "../benchmark_workflow/write_benchmark.html"

@@ -59,6 +59,7 @@ OUT = "example_v.svg" if V else "example.svg"
 ns = {"EXAMPLES": EXAMPLES, "V": V, "OUT_SVG": f"standalone/{OUT}"}
 exec(head, ns)
 exec(r'''
+import base64
 import textwrap
 HL, HL_FILL, GREY = "#0b7a3e", "#eaf5ee", "#9aa1ab"
 DATA, DATA_FILL, DATA_SOFT = "#2a5caa", "#ecf1fa", "#a9c0e8"
@@ -98,8 +99,8 @@ if V:
 
     # the benchmark: a large logo over small data and metric icons
     box(20, 280, 380, 262, INK, "#fafaf8", sw=3, r=22)
-    for cls, f in [("logo", "logo_svg_b64.txt"), ("logo-dark", "logo_dark_svg_b64.txt")]:
-        b64 = open(f"data/{f}").read()
+    for cls, f in [("logo", "black"), ("logo-dark", "white")]:
+        b64 = base64.b64encode(open(f"../sharedimages/svg/benchopt_logo_{f}_path.svg", "rb").read()).decode()
         add(f'<image class="{cls}" x="125" y="290" width="170" height="104" href="data:image/svg+xml;base64,{b64}"/>')
     box(90, 410, 110, 72, INK, "#ffffff", sw=2, r=12)
     for k, c in enumerate([GREY, GREY, DATA]):
@@ -131,8 +132,8 @@ else:
 
     # center: the benchmark, generic data and metric
     box(410, 110, 380, 320, INK, "#fafaf8", sw=3, r=22)
-    for cls, f in [("logo", "logo_svg_b64.txt"), ("logo-dark", "logo_dark_svg_b64.txt")]:
-        b64 = open(f"data/{f}").read()
+    for cls, f in [("logo", "black"), ("logo-dark", "white")]:
+        b64 = base64.b64encode(open(f"../sharedimages/svg/benchopt_logo_{f}_path.svg", "rb").read()).decode()
         add(f'<image class="{cls}" x="555" y="124" width="90" height="55" href="data:image/svg+xml;base64,{b64}"/>')
     box(450, 205, 140, 120, INK, "#ffffff", sw=2.2, r=14)
     for k, c in enumerate([GREY, GREY, DATA]):
