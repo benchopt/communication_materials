@@ -1,0 +1,4 @@
+{"competition": 18482, "phase": 31158, "n_train_subjects": 8, "seed": 42,
+ "ConvPose": {"submission": 1073100, "public": 18.721660749974582, "private": 19.833714895309107},
+ "MeanPose": {"submission": 1073106, "public": 19.273023683253697, "private": 19.41383829995727},
+ "EEGNet": {"submission": 1073107, "public": 20.152855520317186, "private": 19.090566675195813}}

@@ -1,0 +1,1 @@
+{"Ames": {"Linear regression": 28639.569929054847, "Random forest": 25589.30438493333, "TabICL": 22631.270258989727}, "California": {"Linear regression": 53689.50735045232, "Random forest": 33708.742244832036, "TabICL": 24552.93047026405}, "n": {"Ames": [1095, 365], "California": [15480, 5160]}}
