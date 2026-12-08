@@ -26,7 +26,7 @@ Thanks to all the contributors to these releases: Hippolyte Verninas, Bruno Aris
 
 The video (27.7 s, 1080p) is rendered with [Manim](https://www.manim.community/)
 from `release_video.py`, into `media/videos/release_video/1080p60/BenchoptRelease.mp4`.
-`benchopt_1.11_thumbnail.png` is its last frame.
+`benchopt_1.11_thumbnail.png` is its first frame, the catch phrase.
 
 ```bash
 manim -qh release_video.py BenchoptRelease   # -ql for a quick preview
